@@ -6,8 +6,8 @@ An [Agent Plugins 1.0.0](https://agent-plugins.org/specification) package for co
 
 | Skill | When to use it |
 | --- | --- |
-| [refactor-split-stack](skills/refactor-split-stack/SKILL.md) | When planning or running a behaviour-preserving refactor that splits long methods or a large file across several stacks of PRs, written by sub-agent workers. |
-| [thomas-mode](skills/thomas-mode/SKILL.md) | When invoked as `/thomas-mode`. Runs the pstack plugin's `poteto-mode` in the Xum agent harness through the `pstack-in-xum` adapter, with Thomas's few Xum-only limits. |
+| [refactor-split-stack](skills/refactor-split-stack/SKILL.md) | When planning or running a behaviour-preserving refactor that splits long methods or a large file across several stacks of PRs. |
+| [thomas-mode](skills/thomas-mode/SKILL.md) | When invoked as `/thomas-mode`. Runs the pstack plugin's `poteto-mode` in the Xum agent harness through the `pstack-in-xum` adapter, with Thomas's own priorities on top. |
 
 ## Use the plugin
 
@@ -29,7 +29,7 @@ personal-plugins/
         └── SKILL.md
 ```
 
-The repository distributes one plugin, named `personal-plugins` in its manifest. `thomas-mode` needs the pstack plugin and the `pstack-in-xum` skill from `coder/fux-plugins`, and works best with egm and the `egm-in-xum` skill from the same plugin. Skills live directly under the standard's fixed `skills/` discovery location.
+The repository distributes one plugin, named `personal-plugins` in its manifest. `thomas-mode` needs the pstack plugin and the `pstack-in-xum` skill from `coder/fux-plugins`. Skills live directly under the standard's fixed `skills/` discovery location.
 
 ## Validate changes
 
